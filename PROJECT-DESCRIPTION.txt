@@ -1,0 +1,4 @@
+Project: AWS Spring Boot Deployment with RDS MySQL
+Deployment and documentation by JOHN JUSTINE TUAZON
+
+I prepared the MySQL database, packaged the Spring Boot application with Maven, deployed the JAR to Elastic Beanstalk, and reviewed deployment health and database records. The portfolio documents the process and includes my screenshots.

@@ -1,0 +1,23 @@
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*secrets*
+application-local.properties
+application-local.yml
+application-local.yaml
+*.pem
+*.key
+credentials
+
+# Build outputs and IDE files
+target/
+.metadata/
+.settings/
+.classpath
+.project
+*.log
+
+# Operating system files
+Thumbs.db
+.DS_Store
